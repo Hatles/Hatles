@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`Pedantry is fine, unless you're on the receiving end. And not a pedant.`
+`Exercise in the rain can really make you feel alive.`
 
 Powered by https://api.adviceslip.com/
 
