@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`Exercise in the rain can really make you feel alive.`
+`One of the single best things about being an adult, is being able to buy as much LEGO as you want.`
 
 Powered by https://api.adviceslip.com/
 
