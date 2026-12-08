@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`If you're squashed close to strangers on public transport, try not to be rude to them. No one likes those situations.`
+`Life is better when you sing about bananas.`
 
 Powered by https://api.adviceslip.com/
 
