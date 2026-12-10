@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`Pedantry is fine, unless you're on the receiving end. And not a pedant.`
+`Age is of no importance, unless you are a cheese.`
 
 Powered by https://api.adviceslip.com/
 
