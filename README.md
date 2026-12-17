@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`Vinegar is a powerful cleaning agent.`
+`Always bet on black.`
 
 Powered by https://api.adviceslip.com/
 
