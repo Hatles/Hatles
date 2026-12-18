@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`Always bet on black.`
+`It's always the quiet ones.`
 
 Powered by https://api.adviceslip.com/
 
