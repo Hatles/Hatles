@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`When hugging, hug with both arms and apply reasonable, affectionate pressure.`
+`Sing in the shower.`
 
 Powered by https://api.adviceslip.com/
 
