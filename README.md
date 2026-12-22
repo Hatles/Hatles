@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`If you find yourself distressed about something, ask yourself if it will still matter tomorrow or next week or next month.`
+`Never buy cheap cling film.`
 
 Powered by https://api.adviceslip.com/
 
