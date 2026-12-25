@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`One of the single best things about being an adult, is being able to buy as much LEGO as you want.`
+`Never run with scissors.`
 
 Powered by https://api.adviceslip.com/
 
