@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`One of the top five regrets people have is that they didn't have the courage to be their true self.`
+`For every complex problem there is an answer that is clear, simple, and wrong.`
 
 Powered by https://api.adviceslip.com/
 
