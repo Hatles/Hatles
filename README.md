@@ -7,7 +7,7 @@
 
 **Random slip advice:**
 
-`To improve productivity, always have a shittier task to put off.`
+`Brush your teeth the moment you get up.`
 
 Powered by https://api.adviceslip.com/
 
